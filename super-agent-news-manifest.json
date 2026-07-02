@@ -1,0 +1,28 @@
+{
+  "citations": [
+    "[investor.servicenow.com](https://investor.servicenow.com/news/news-details/2026/ServiceNow-launches-Autonomous-Workforce-that-thinks-and-acts-adds-Moveworks-to-the-ServiceNow-AI-Platform/default.aspx)",
+    "[reuters.com](https://www.reuters.com/technology/servicenow-buy-ai-firm-moveworks-29-billion-tap-new-customers-2025-03-10/)",
+    "[blog.google](https://blog.google/technology/ai/introducing-computer-use-gemini-3-5-flash/)",
+    "[memeburn.com](https://memeburn.com/2026/06/google-gives-gemini-3-5-flash-computer-use-for-ai-agents/)",
+    "[scmedia.com](https://www.scmagazine.com/analysis/ai/shell-injection-flaw-found-in-10-of-11-open-source-ai-agents)",
+    "[securityaffairs.com](https://securityaffairs.com/170000/security/guardfall-ai-agents.html)",
+    "[mit.edu](https://news.mit.edu/2026/qa-what-agentic-ai-today-and-what-do-we-want-it-be)"
+  ],
+  "design_plan": "rng=42; architecture=reuse comparison-page system; AIDA checked; hero max-width=1120px for 2\u20133 lines; bento grid-auto-flow=dense verified; all competitors label-swept; CTA contrast black/white pills verified",
+  "generated_at": "2026-07-02T18:33:40.794470+00:00",
+  "headline": "Super for ecommerce operators monitoring orders, support, and repetitive admin",
+  "site_brief": {
+    "audience": "ecommerce operators monitoring orders, support, and repetitive admin",
+    "goal": "Create a conversion-focused landing page for this audience. Tie current market evidence to pain points, then show how Super can operate apps and reuse a computer-use cache for repeated work.",
+    "kind": "niche_landing",
+    "queries": [
+      "ecommerce operators monitoring orders, support, and repetitive admin AI assistant",
+      "ecommerce operators monitoring orders, support, and repetitive admin personal AI agent",
+      "computer use AI agent",
+      "AI workflow automation"
+    ],
+    "slug": "super-for-ecommerce-operators-monitoring-orders-support-an",
+    "title": "Super for ecommerce operators monitoring orders, support, and repetitive admin"
+  },
+  "summary": "A conversion\u2011focused niche landing page for ecommerce operators who live inside Shopify, Zendesk, email, and spreadsheets. Super is positioned as the sharper, cheaper alternative for repeated computer\u2011use workflows, with personal AI agents that actually operate apps and reuse a computer\u2011use cache. The page mirrors Super\u2019s best comparison\u2011page visual system, cites current market evidence around agentic AI, computer use, and security, and fairly references competitors like ChatGPT, Gemini, Siri, Grok, Folk, and Orchids as context."
+}
